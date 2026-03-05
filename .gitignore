@@ -1,0 +1,35 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+# Editor-based HTTP Client requests
+/httpRequests/
+# Datasource local storage ignored files
+/dataSources/
+/dataSources.local.xml
+
+# --- Python & IDE (Standards) ---
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+venv/
+.venv/
+
+# --- SECURITY (Critical) ---
+# Prevents accidental upload of API keys and secrets
+*.env
+.env
+
+# --- FIM PROJECT: Local Data (Never share) ---
+# 1. Monitored folder (Contains your test files)
+Files/
+
+# 2. Quarantine folder (Contains potential viruses)
+Quarantine/
+
+# 3. Hash database (Local state specific to your machine)
+baseline.json
+baseline.txt
+
+# 4. Event logs
+fim_events.json
